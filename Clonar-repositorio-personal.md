@@ -1,10 +1,10 @@
 # Cómo clonar un repositorio de GitHub a la computadora
-**1.** Copia la URL del repositorio que se quiere clonar.
+**1.** Copiar la URL (HTTPS) del repositorio que se quiere clonar.
 
 ![](https://user-images.githubusercontent.com/111091315/185255908-2e2297c6-298b-4f4a-8172-5e268a0c86f3.PNG)
 
 
-**2.** Abrir Git Bash e ingresar el comando _git clone_ seguido de la url copiada en el paso anterior.
+**2.** Abrir Git Bash e ingresar el comando _"git clone"_ seguido de la url del repositorio.
 ![](https://user-images.githubusercontent.com/111091315/185256097-170653fc-7fa0-453d-9398-8f34bb85b531.PNG)
 
 
